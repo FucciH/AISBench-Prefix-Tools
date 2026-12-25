@@ -32,6 +32,6 @@ jobs:
       - name: Exercise Docker and containerd lifecycles
         run: |
           for backend in docker nerdctl; do
-            sudo env AISBENCH_SMOKE_BACKEND="$backend" AISBENCH_SMOKE_IMAGE_TAR=/tmp/aisbench-image.tar \
+            sudo env AISBENCH_SMOKE_BACKEND="$backend" AISBENCH_SMOKE_SOCKET=/run/containerd/containerd.sock AISBENCH_SMOKE_IMAGE_TAR=/tmp/aisbench-image.tar \
               /usr/bin/python3 -m unittest discover -s tests -p test_runtime_smoke.py -v
           done

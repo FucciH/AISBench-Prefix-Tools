@@ -134,7 +134,7 @@ class LanguageSwitchTests(unittest.TestCase):
             self.assertIn("Copy all", texts)
             self.assertIn(
                 "Loaded content: 5 characters "
-                "(files use the last 2MB; docker logs use the last 5000 lines)",
+                "(files use the last 2MB; container logs use the last 5000 lines)",
                 texts)
             self.assertFalse(
                 [text for text in texts if re.search(r"[\u4e00-\u9fff]", text)])

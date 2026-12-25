@@ -612,7 +612,7 @@ TRANSLATIONS = {
         '连接成功: {host}:{port}': 'Connected: {host}:{port}',
         'SSH连接错误: {error}': 'SSH connection error: {error}',
         '连接失败: {error}': 'Connection failed: {error}',
-        '查询失败: {error}。可先上传tar包，部署时会检查容器运行时。': 'Query failed: {error}. You can upload a tar package first; Docker will be checked during deployment.',
+        '查询失败: {error}。可先上传tar包，部署时会检查容器运行时。': 'Query failed: {error}. You can upload a tar package first; the selected container runtime will be checked during deployment.',
         '发现 {count} 个镜像，请选择AISBench镜像；如无合适镜像，请切换为上传tar包。': 'Found {count} image(s). Select an AISBench image; if none is suitable, switch to uploading a tar package.',
         '关键词"{keyword}"匹配 {matched}/{total} 个镜像': 'Keyword "{keyword}" matched {matched} of {total} image(s)',
         '各节点信息，格式为 ["{ip}:{port}"]\n'
