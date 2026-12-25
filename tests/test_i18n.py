@@ -122,7 +122,7 @@ class LanguageSwitchTests(unittest.TestCase):
             self.assertIn("Log source", texts)
             self.assertIn("Host file", texts)
             self.assertIn("File in container", texts)
-            self.assertIn("Container log (docker logs)", texts)
+            self.assertIn("Container output logs", texts)
             self.assertIn(
                 "File browser (double-click to enter a directory, "
                 "single-click to select a file)", texts)
@@ -167,7 +167,7 @@ class LanguageSwitchTests(unittest.TestCase):
             "Loaded content: 5 characters",
             i18n.trf(
                 "已加载内容: {chars} 字符 "
-                "(文件取尾部 {file_mb}MB, docker logs 取尾部 {docker_lines} 行)",
+                "(文件取尾部 {file_mb}MB, 容器日志取尾部 {docker_lines} 行)",
                 chars=5, file_mb=2, docker_lines=5000))
 
 
